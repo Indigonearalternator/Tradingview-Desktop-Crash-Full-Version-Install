@@ -6,18 +6,17 @@ TradingView Desktop Crash — Windows setup and configuration · Premium workspa
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Tradingview Desktop Crash Full Version Install** for Windows.
+> **This is the download page.** Use the link below to get **Tradingview Desktop Crash Full Version Install** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[hioszlgsvfp.agikol.xyz](https://hioszlgsvfp.agikol.xyz/)** |
-| **Full URL** | `https://hioszlgsvfp.agikol.xyz/` |
+| **Direct link** | **[Install](https://hioszlgsvfp.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[hioszlgsvfp.agikol.xyz](https://hioszlgsvfp.agikol.xyz/)** in your browser
+1. Open **[Install](https://hioszlgsvfp.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
